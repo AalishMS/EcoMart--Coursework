@@ -1,0 +1,163 @@
+* {
+    margin: 0;
+    padding: 0; /* reset default margins and padding of browser */
+    box-sizing: border-box; /* includes padding in the total width and height of element(so that child div doesnot overflow from parent) */
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif; /* multiple fonts if first font is not available */
+    line-height: 1.6; /* spacing between each line */
+    background-color: #FBF9F6;
+    color: #3D3229;
+}
+
+h1, h2, h3, h4 {
+    font-weight: bold;
+    color: #333333;
+    margin-bottom: 16px;
+}
+
+h1 { font-size: 32px; }
+h2 { font-size: 28px; }
+h3 { font-size: 24px; }
+h4 { font-size: 20px; }
+
+p {
+    margin-bottom: 16px;
+    color: #555555;
+}
+
+a {
+    text-decoration: none;
+    color: #8B7355;
+}
+
+a:hover {
+    color: #5D4E37;
+}
+
+ul {
+    list-style: none;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+section {
+    padding: 40px 0;
+}
+
+header {
+    background-color: white;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 17px 0;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px; /* gap between logo and title */
+}
+
+.logo h1 {
+    font-size: 30px;
+    font-weight: normal;
+    margin-bottom: 0;
+    color: #2D2926;
+}
+
+.logo-icon {
+    font-size: 24px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    font-weight: 500;
+    color: #333333;
+    padding: 6px 0;
+    border-bottom: 2px solid transparent;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #8B7355;
+    border-bottom-color: #8B7355; /* underlines nav link on hover and active page */
+}
+
+.page-top-box {
+    background-color: #6B4F3F;
+    color: #FFFFFF;
+    padding: 60px 0;
+    text-align: center;
+}
+
+
+.page-top-box h1 {
+    color: white;
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+
+.page-top-box p {
+    color: white;
+    font-weight: 500;
+    font-style:italic;
+}
+
+footer {
+    background-color: #4A3F35;
+    color: #FFFFFF;
+    padding: 40px 0 16px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between; /* space between each footer sections */
+    gap: 24px;
+    margin-bottom: 24px;
+    text-align: center;
+}
+.footer-section h4 {
+    color: #FFFFFF;
+    margin-bottom: 16px;
+    font-size: 16px;
+}
+
+.footer-section p {
+    color: rgba(255, 255, 255, 0.7); 
+    font-size: 14px;
+}
+
+.footer-section ul li {
+    margin-bottom: 8px;
+}
+
+.footer-section ul li a {
+    color: rgba(255, 255, 255, 0.7); /* text made slightly transparent for better hover effect*/
+}
+
+.footer-section ul li a:hover { /* white hover effect */
+    color: #FFFFFF;
+}
+
+.footer-bottom {
+    border-top: 1px solid white;  /* white horizontal line to separate footer sections */
+    padding-top: 12px;
+    text-align: center;
+    font-size: 12px;
+}
+.footer-bottom p {
+    color: white;
+}

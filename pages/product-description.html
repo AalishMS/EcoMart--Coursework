@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Product Description</title>
+        <link rel="stylesheet" href="../css/style.css">
+        <style>
+            body{
+                background-color: #F5EDE0;
+            }
+            .product-heading
+            {
+                color: white;
+                font-size: 50px;
+                margin-bottom: 10px;
+            }
+            .top-box{
+                background-color: #6B4F3F;
+                color: #FFFFFF;
+                padding: 60px;
+                text-align: center;
+            }
+
+            .product
+            {
+                display:flex;
+                max-width: 1200px; /* limit maximum width to center the contents */
+                justify-content: space-between; /* Space the image and product description evenly in the corners of the div */
+                padding: 0 60px;
+                padding-right: 200px;
+                margin:60px auto; /* center the main contents horizontally and add 60px top and bottom margins */
+            }
+            .product-description
+            {
+                font-size: 20px;
+                line-height: 1.6;
+                color: #2f3e2f;
+                margin: 30px;
+                margin-left: 100px; /* adding more space between the description and the image */
+                width: 600px;
+            }
+            .product-image
+            {
+                margin-top: 30px;
+                height: 400px;
+                width: 400px;
+                
+            }
+            .product-image img
+            {
+                width:400px;
+                height:400px;
+                object-fit: cover; /* cropping the image to fit its div */
+                border-radius: 10px;
+                box-shadow: 0 2px 8px rgba(0, 0, 0,0.5); /* downward shadow effect to the image */
+            }
+
+        </style>
+    </head>
+    <body>
+        <header>
+            <div class="container">
+                <nav>
+                    <div class="logo">
+                        <span class="logo-icon">🛍️</span> <!--Logo emoji in span tag to target its styling separately-->
+                        <h1>EcoMart</h1>
+                    </div>
+                    
+                    <ul class="nav-links">
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="../pages/products.html" class="active">Products</a></li>
+                        <li><a href="../pages/blog.html">Blog</a></li>
+                        <li><a href="../pages/research.html">Research</a></li>
+                        <li><a href="../pages/about.html">About Us</a></li>
+                        <li><a href="../pages/contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+        <div class="top-box">
+            <h1 class="product-heading">Ceramic Pot</h1>
+        </div>
+            <div class="product">
+                <div class="product-image"> <img src="../images/ceramic pot.jpg"></div>
+                <section class="product-description">
+                    <h2>Product Description</h2>
+                    <p>
+                        Our handcrafted ceramic pots are made from natural clay. Each pot is crafted carefully with precision to ensure our A-1 quality.
+                        <ul>
+                            <li>Rating: ⭐⭐⭐⭐</li>
+                            <li>Colors: Paper Bag Brown, Black, Beige</li>
+                            <li>Quantity: 49</li>
+                            <li>Price: 405</li>
+                        </ul>
+                    </p>
+                </section>
+            </div>
+        <footer>
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-section">
+                        <h4>🛍️ EcoMart</h4>
+                        <p>Sustainable living products since 2026.</p>
+                    </div>
+                    
+                    <div class="footer-section">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="../index.html">Home</a></li>
+                            <li><a href="products.html">Products</a></li>
+                            <li><a href="blog.html">Blog</a></li>
+                            <li><a href="research.html">Research</a></li>
+                            <li><a href="about.html">About Us</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-section">
+                        <h4>Contact Us</h4>
+                        <ul>
+                            <li>Islington College, Kamal Pokhari</li>
+                            <li>hello@ecomart.com</li>
+                            <li>977+ 98123456789</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="footer-bottom">
+                    <p>&copy; 2026 EcoMart. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>

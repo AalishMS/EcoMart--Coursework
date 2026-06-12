@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Products - EcoMart</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style> /*Internal CSS for product page specific styling*/
+        .products
+        {
+            display:flex;
+            justify-content: space-between; /* spaces products evenly with first item at the start of the div and last item at the end of the div */
+            flex-wrap: wrap; /* allows products to move to the next line if space is limited */
+            gap:65px 20px;  /* space between rows and columns in products */
+            margin-left: auto;
+            margin-right: auto;
+            padding:70px 0;
+            width: 85%;
+            justify-items:center;
+        }
+        .item
+        {
+            width:300px;
+            height:380px;
+            background-color: #F5EDE0;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0,0.5); /* downward shadows effect on each product */
+            transition: all 0.4s ease; /* transition animation duration and its smooth effect */
+        }
+        .item:hover
+        {
+            box-shadow: 0 4px 16px rgba(0, 0, 0,0.7); /* darker shadows on hover */
+            transform: translateY(-5px); /* hovered product moves 5px up */
+        }
+        .item:hover .item-price
+        {
+            color: black; /* change item color to black on hover */
+        }
+        .item-name
+        {
+            text-align:center;
+            font-weight: 500;
+            font-size: 18px;
+            color: #333333;
+            margin-top:10px;
+        }
+        .item-price
+        {
+            font-weight: 450;
+            font-size: 16px;
+            color: #333333;
+            margin: 0;
+        }
+        
+        .item img
+        {
+            width:300px;
+            height:275px;
+            object-fit:cover; /* croped image to fit the div */
+            border-top-right-radius: 10px;
+            border-top-left-radius: 10px;
+        }
+        .price {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+        }
+        .addtocart-button {
+            padding: 5px 12px;
+            background-color: #6B4F3F;
+            color: white;
+            border: none; /* remove default black borders */
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 13px;
+            transition: all 0.3s ease;
+        }
+        .addtocart-button:hover {
+            background-color: rgb(165, 100, 70);
+        }
+        .cart-section {
+            display: flex;
+            justify-content: flex-end;
+            padding-right: 115px;
+            padding-top: 20px;
+            background-color: #F5EDE0;
+        }
+        .cart {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            background-color: #6B4F3F;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-size: 16px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <span class="logo-icon">🛍️</span> <!--Logo emoji in span tag to target its styling separately-->
+                    <h1>EcoMart</h1>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="../pages/products.html" class="active">Products</a></li>
+                    <li><a href="../pages/blog.html">Blog</a></li>
+                    <li><a href="../pages/research.html">Research</a></li>
+                    <li><a href="../pages/about.html">About Us</a></li>
+                    <li><a href="../pages/contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-top-box">
+            <div class="container">
+                <h1>Products</h1>
+                <p>Sustainable products for everyday living</p>
+            </div>
+        </section>
+    </main>
+    <div class="cart-section">
+        <div class="cart">
+            🛒 Cart: <span id="cartCounter">0</span> items
+        </div>
+    </div>
+    <div style="background-color: #F5EDE0;"> <!-- Light background for product section, Inline CSS-->
+        <div class="products">
+            <a href="product-description.html" target="_blank">
+            <div class="item">
+                <img src="../images/ceramic pot.jpg">
+                <p class="item-name">Ceramic Pot</p>
+                <div class="price">
+                    <p class="item-price">Rs.405</p>
+                    <button class="addtocart-button" onclick="addToCart(event)">Add to Cart</button>
+                </div>
+            </div>
+            </a>
+            <a href="product-description.html" target="_blank">
+            <div class="item">
+                <img src="../images/totemag-table.jpg">
+                <p class="item-name">Totebag</p>
+                <div class="price">
+                    <p class="item-price">Rs.250</p>
+                    <button class="addtocart-button" onclick="addToCart(event)">Add to Cart</button>
+                </div>
+            </div>
+            </a>
+            <a href="product-description.html" target="_blank">
+            <div class="item">
+                <img src="../images/bamboo cutting board.jpg">
+                <p class="item-name">Bamboo Cutting Board</p>
+                <div class="price">
+                    <p class="item-price">Rs.700</p>
+                    <button class="addtocart-button" onclick="addToCart(event)">Add to Cart</button>
+                </div>
+            </div>
+            </a>
+            <a href="product-description.html" target="_blank">
+            <div class="item">
+                <img src="../images/sukul.jpg">
+                <p class="item-name">Straw Mat (Sukul)</p>
+                <div class="price">
+                    <p class="item-price">Rs.350</p>
+                    <button class="addtocart-button" onclick="addToCart(event)">Add to Cart</button>
+                </div>
+            </div>
+            </a>
+            <a href="product-description.html" target="_blank">
+            <div class="item">
+                <img src="../images/brown rechargeable batteries.jpg">
+                <p class="item-name">Rechargeable Batteries (4)</p>
+                <div class="price">
+                    <p class="item-price">Rs.300</p>
+                    <button class="addtocart-button" onclick="addToCart(event)">Add to Cart</button>
+                </div>
+            </div>
+            </a>
+            <a href="product-description.html" target="_blank">
+            <div class="item">
+                <img src="../images/light brown paper straws.jpg">
+                <p class="item-name">Paper Straws (12)</p>
+                <div class="price">
+                    <p class="item-price">Rs.80</p>
+                    <button class="addtocart-button" onclick="addToCart(event)">Add to Cart</button>
+                </div>
+            </div>
+            </a>
+            <a href="product-description.html" target="_blank">
+            <div class="item">
+                <img src="../images/recycled notebook.jpg">
+                <p class="item-name">Recycled Notebook</p>
+                <div class="price">
+                    <p class="item-price">Rs.60</p>
+                    <button class="addtocart-button" onclick="addToCart(event)">Add to Cart</button>
+                </div>
+            </div>
+            </a>
+            <a href="product-description.html" target="_blank">
+            <div class="item">
+                <img src="../images/SteelStraws.jpg">
+                <p class="item-name">Steel Straws (12)</p>
+                <div class="price">
+                    <p class="item-price">Rs.200</p>
+                    <button class="addtocart-button" onclick="addToCart(event)">Add to Cart</button>
+                </div>
+            </div>
+            </a>
+            <a href="product-description.html" target="_blank">
+            <div class="item">
+                <img src="../images/LaptopBag.jpg">
+                <p class="item-name">Laptop Bag</p>
+                <div class="price">
+                    <p class="item-price">Rs.800</p>
+                    <button class="addtocart-button" onclick="addToCart(event)">Add to Cart</button>
+                </div>
+            </div>
+            </a>
+            <a href="product-description.html" target="_blank">
+            <div class="item">
+                <img src="../images/BananaPlate.jpg">
+                <p class="item-name">Banana Leaf Plate (4)</p>
+                <div class="price">
+                    <p class="item-price">Rs.150</p>
+                    <button class="addtocart-button" onclick="addToCart(event)">Add to Cart</button>
+                </div>
+            </div>
+            </a>
+            <a href="product-description.html" target="_blank">
+            <div class="item">
+                <img src="../images/bambooFrame.jpg">
+                <p class="item-name">Bamboo Photo Frame</p>
+                <div class="price">
+                    <p class="item-price">Rs.250</p>
+                    <button class="addtocart-button" onclick="addToCart(event)">Add to Cart</button>
+                </div>
+            </div>
+            </a>
+            <a href="product-description.html" target="_blank">
+            <div class="item">
+                <img src="../images/Pet waste bag.jpg">
+                <p class="item-name">Pet Waste Bag</p>
+                <div class="price">
+                    <p class="item-price">Rs.120</p>
+                    <button class="addtocart-button" onclick="addToCart(event)">Add to Cart</button>
+                </div>
+            </div>
+            </a>
+        </div>
+    </div>
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>🛍️ EcoMart</h4>
+                    <p>Sustainable living products since 2026.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4> 
+                    <ul>
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="../pages/products.html">Products</a></li>
+                        <li><a href="../pages/blog.html">Blog</a></li>
+                        <li><a href="../pages/research.html">Research</a></li>
+                        <li><a href="../pages/about.html">About Us</a></li>
+                        <li><a href="../pages/contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li>Islington College, Kamal Pokhari</li>
+                        <li>hello@ecomart.com</li>
+                        <li>977+ 98123456789</li>
+                    </ul>
+                </div>
+ 
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 EcoMart. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+<script>
+    // Cart counter JS
+    let cartCount = 0;
+    function addToCart(event) 
+    {
+        event.preventDefault(); // prevents the anchor tag to link to product description page
+        cartCount++;
+        document.getElementById('cartCounter').textContent = cartCount; // change value of cart
+        alert('Product added to cart');
+    } 
+</script>
+</html>
